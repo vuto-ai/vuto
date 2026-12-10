@@ -66,12 +66,24 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Vercel AI SDK | [`configs/vercel-ai-sdk.ts`](configs/vercel-ai-sdk.ts) | `@ai-sdk/openai-compatible` |
 | SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
 
+### Desktop & Self-Hosted AI Apps
+
+| App | Config / Setup | Base URL |
+| --- | --- | --- |
+| Open WebUI | [`configs/open-webui.env`](configs/open-webui.env) | `https://vuto.ai/v2` |
+| LobeHub / LobeChat | [`configs/lobehub.env`](configs/lobehub.env) | `https://vuto.ai/v2` |
+| LibreChat | [`configs/librechat.yaml`](configs/librechat.yaml) | `https://vuto.ai/v2` |
+| AnythingLLM | [`configs/anythingllm.env`](configs/anythingllm.env) | `https://vuto.ai/v2` |
+| SillyTavern | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
+| Cherry Studio / Jan | Add OpenAI-compatible provider `https://vuto.ai/v2`, model `vuto-2` | `https://vuto.ai/v2` |
+
 ## 3. SDK & Autonomous Agent Examples (`examples/`)
 
 - **OpenAI Python SDK**: [`examples/openai_sdk.py`](examples/openai_sdk.py)
 - **OpenAI TypeScript SDK**: [`examples/openai-sdk.ts`](examples/openai-sdk.ts)
 - **Anthropic TypeScript SDK**: [`examples/anthropic-sdk.ts`](examples/anthropic-sdk.ts)
 - **Accountless x402 Base USDC API Key**: [`examples/x402-autonomous-key.sh`](examples/x402-autonomous-key.sh)
+- **1-Command Live Verification Script** (Models, Chat, Anthropic Messages, MCP): [`examples/verify-vuto.sh`](examples/verify-vuto.sh)
 
 ## 4. MCP Tools (`https://vuto.ai/mcp`)
 
