@@ -57,6 +57,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | LiteLLM Proxy | [`configs/litellm-config.yaml`](configs/litellm-config.yaml) | `https://vuto.ai/v2` |
 | OpenClaw | [`configs/openclaw.json`](configs/openclaw.json) | `https://vuto.ai/v2` |
 | Vercel AI SDK | [`configs/vercel-ai-sdk.ts`](configs/vercel-ai-sdk.ts) | `@ai-sdk/openai-compatible` |
+| SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
 
 ## 3. SDK & Autonomous Agent Examples (`examples/`)
 
