@@ -97,3 +97,32 @@ Vuto exposes 13 tools over Streamable HTTP (`ai.vuto/vuto` in the Official MCP R
 ## License
 
 MIT
+
+## Installable MCP Server (`vuto-mcp`) & Glama Listing
+
+Run Vuto's 13 hosted MCP tools (`vuto_chat`, `vuto_usage`, `vuto_find_code`, `vuto_docs_search`, `vuto_cloudflare_docs`, `vuto_site_search`, `vuto_generate_image`, `vuto_edit_image`, `vuto_discover_tools`, `vuto_run_tool`, `vuto_execute_code`, `vuto_decide`, `vuto_people_search`) over stdio in Claude Desktop, Cursor, Windsurf, or any local MCP client with zero external dependencies:
+
+```bash
+npx -y github:vuto-ai/vuto
+```
+
+```json
+{
+  "mcpServers": {
+    "vuto": {
+      "command": "npx",
+      "args": ["-y", "github:vuto-ai/vuto"],
+      "env": {
+        "VUTO_API_KEY": "paste_your_vuto_key"
+      }
+    }
+  }
+}
+```
+
+### Inspect on Glama before installing
+
+View Vuto's verified listing on [Glama MCP Directory](https://glama.ai/mcp/connectors/ai.vuto/vuto) to:
+
+- Browse all 13 MCP tools, schemas, and the live quality score.
+- Test the server directly in the browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector) before installing.
