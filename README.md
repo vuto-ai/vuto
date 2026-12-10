@@ -33,6 +33,13 @@ vuto login
 vuto connect --auto
 ```
 
+Homebrew (macOS Apple Silicon & Linux):
+
+```sh
+brew tap vuto-ai/vuto https://github.com/vuto-ai/vuto
+brew install vuto-ai/vuto/vuto
+```
+
 Windows PowerShell:
 
 ```powershell
