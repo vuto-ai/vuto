@@ -20,7 +20,7 @@ Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 | Output pricing | `$4.00 / 1M` tokens |
 | Modalities | Text, images (`jpeg`, `png`, `gif`, `webp`), PDF & office documents |
 | Reasoning control | `reasoning_effort`: `none`, `low`, `medium`, `high`, `max` |
-| APIs | OpenAI Chat Completions (`/v2/chat/completions`), Anthropic Messages (`/v2/messages`, `/v1/messages`), OpenAI Responses (`/v2/responses`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
+| APIs | OpenAI Chat Completions (`/v2/chat/completions`), Anthropic Messages (`/v2/messages`, `/v1/messages`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
 | Billing | Prepaid credits & Pro/Max/Ultra plans via Card, USDC (`x402`, Base/Solana/Ethereum/Arbitrum), Monero (`XMR`), BTC, ETH, SOL. No 5-hour rate caps. |
 
 ## 1. One-Command CLI Setup
@@ -53,7 +53,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Tool | Config File | Endpoint |
 | --- | --- | --- |
 | Claude Code | [`configs/claude-code.sh`](configs/claude-code.sh) | `ANTHROPIC_BASE_URL=https://vuto.ai` |
-| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`responses`) |
+| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`wire_api = chat`) |
 | OpenCode | [`configs/opencode.json`](configs/opencode.json) | `https://vuto.ai/v2` + local MCP |
 | Cline / Roo Code / Kilo Code | [`configs/cline-roo-kilo.json`](configs/cline-roo-kilo.json) | `https://vuto.ai/v2` |
 | Cursor (MCP) | [`configs/cursor-mcp.json`](configs/cursor-mcp.json) | Local `vuto mcp` |
