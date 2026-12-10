@@ -53,7 +53,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Tool | Config File | Endpoint |
 | --- | --- | --- |
 | Claude Code | [`configs/claude-code.sh`](configs/claude-code.sh) | `ANTHROPIC_BASE_URL=https://vuto.ai` |
-| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`wire_api = chat`) |
+| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`/v2/chat/completions`, stateless `/v2/responses`, `/v2/messages`) (`wire_api = chat`) |
 | OpenCode | [`configs/opencode.json`](configs/opencode.json) | `https://vuto.ai/v2` + local MCP |
 | Cline / Roo Code / Kilo Code | [`configs/cline-roo-kilo.json`](configs/cline-roo-kilo.json) | `https://vuto.ai/v2` |
 | Cursor (MCP) | [`configs/cursor-mcp.json`](configs/cursor-mcp.json) | Local `vuto mcp` |
