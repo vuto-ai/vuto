@@ -1,0 +1,43 @@
+{
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "vuto": {
+        "baseUrl": "https://vuto.ai/v2",
+        "apiKey": "${VUTO_API_KEY}",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "vuto-2",
+            "name": "Vuto 2",
+            "reasoning": true,
+            "input": [
+              "text",
+              "image"
+            ],
+            "cost": {
+              "input": 1.0,
+              "output": 4.0,
+              "cacheRead": 0.03,
+              "cacheWrite": 0
+            },
+            "contextWindow": 524288,
+            "maxTokens": 16384
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "vuto/vuto-2"
+      },
+      "models": {
+        "vuto/vuto-2": {
+          "alias": "vuto"
+        }
+      }
+    }
+  }
+}

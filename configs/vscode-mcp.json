@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "vuto": {
+      "type": "stdio",
+      "command": "vuto",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

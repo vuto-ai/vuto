@@ -1,0 +1,15 @@
+{
+  "provider": "openai-compatible",
+  "baseUrl": "https://vuto.ai/v2",
+  "apiKey": "${VUTO_API_KEY}",
+  "modelId": "vuto-2",
+  "modelInfo": {
+    "maxTokens": 16384,
+    "contextWindow": 524288,
+    "supportsImages": true,
+    "supportsPromptCache": true,
+    "inputPrice": 1.0,
+    "cacheReadsPrice": 0.03,
+    "outputPrice": 4.0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "vuto": {
+      "command": "vuto",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

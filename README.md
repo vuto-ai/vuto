@@ -1,2 +1,75 @@
-# vuto
-Official Vuto 2 developer quickstart, SDK examples, MCP server config, and coding-agent templates (Claude Code, Codex, OpenCode, Cline, Roo Code, Kilo Code, Cursor, Zed, Aider, LiteLLM).
+# Vuto 2 Developer Quickstart & Agent Configs
+
+Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
+
+- Website: https://vuto.ai
+- Developer docs: https://vuto.ai/developers
+- Pricing: https://vuto.ai/pricing
+- Machine-readable reference: https://vuto.ai/llms.txt
+- OpenAPI 3.1.0 spec: https://vuto.ai/.well-known/openapi.json
+- Official MCP Registry: `ai.vuto/vuto` (`https://vuto.ai/mcp`)
+
+## Model Specifications (`vuto-2`)
+
+| Spec | Value |
+| --- | --- |
+| Context window | `524,288` tokens |
+| Max output | `16,384` tokens |
+| Input pricing | `$1.00 / 1M` tokens |
+| Cached input pricing | `$0.03 / 1M` tokens |
+| Output pricing | `$4.00 / 1M` tokens |
+| Modalities | Text, images (`jpeg`, `png`, `gif`, `webp`), PDF & office documents |
+| Reasoning control | `reasoning_effort`: `none`, `low`, `medium`, `high`, `max` |
+| APIs | OpenAI Chat Completions (`/v2/chat/completions`), Anthropic Messages (`/v2/messages`, `/v1/messages`), OpenAI Responses (`/v2/responses`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
+| Billing | Prepaid credits & Pro/Max/Ultra plans via Card, USDC (`x402`, Base/Solana/Ethereum/Arbitrum), Monero (`XMR`), BTC, ETH, SOL. No 5-hour rate caps. |
+
+## 1. One-Command CLI Setup
+
+Install the Vuto CLI and wire every detected editor or agent automatically:
+
+```sh
+curl -fsSL https://vuto.ai/install | sh
+vuto login
+vuto connect --auto
+```
+
+Windows PowerShell:
+
+```powershell
+irm https://vuto.ai/install.ps1 | iex
+```
+
+Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, Roo Code, Claude Code, and OpenCode.
+
+## 2. Coding Agent Configurations (`configs/`)
+
+| Tool | Config File | Endpoint |
+| --- | --- | --- |
+| Claude Code | [`configs/claude-code.sh`](configs/claude-code.sh) | `ANTHROPIC_BASE_URL=https://vuto.ai` |
+| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`responses`) |
+| OpenCode | [`configs/opencode.json`](configs/opencode.json) | `https://vuto.ai/v2` + local MCP |
+| Cline / Roo Code / Kilo Code | [`configs/cline-roo-kilo.json`](configs/cline-roo-kilo.json) | `https://vuto.ai/v2` |
+| Cursor (MCP) | [`configs/cursor-mcp.json`](configs/cursor-mcp.json) | Local `vuto mcp` |
+| VS Code (MCP) | [`configs/vscode-mcp.json`](configs/vscode-mcp.json) | Local `vuto mcp` |
+| Remote Streamable HTTP MCP | [`configs/mcp-remote.json`](configs/mcp-remote.json) | `https://vuto.ai/mcp` |
+| Zed | [`configs/zed-settings.json`](configs/zed-settings.json) | `https://vuto.ai/v2` |
+| Aider | [`configs/aider.env`](configs/aider.env) | `https://vuto.ai/v2` |
+| LiteLLM Proxy | [`configs/litellm-config.yaml`](configs/litellm-config.yaml) | `https://vuto.ai/v2` |
+| OpenClaw | [`configs/openclaw.json`](configs/openclaw.json) | `https://vuto.ai/v2` |
+| Vercel AI SDK | [`configs/vercel-ai-sdk.ts`](configs/vercel-ai-sdk.ts) | `@ai-sdk/openai-compatible` |
+
+## 3. SDK & Autonomous Agent Examples (`examples/`)
+
+- **OpenAI Python SDK**: [`examples/openai_sdk.py`](examples/openai_sdk.py)
+- **OpenAI TypeScript SDK**: [`examples/openai-sdk.ts`](examples/openai-sdk.ts)
+- **Anthropic TypeScript SDK**: [`examples/anthropic-sdk.ts`](examples/anthropic-sdk.ts)
+- **Accountless x402 Base USDC API Key**: [`examples/x402-autonomous-key.sh`](examples/x402-autonomous-key.sh)
+
+## 4. MCP Tools (`https://vuto.ai/mcp`)
+
+Vuto exposes 13 tools over Streamable HTTP (`ai.vuto/vuto` in the Official MCP Registry):
+`vuto_chat`, `vuto_usage`, `vuto_find_code`, `vuto_docs_search`, `vuto_cloudflare_docs`, `vuto_site_search`, `vuto_generate_image`, `vuto_edit_image`, `vuto_discover_tools`, `vuto_run_tool`, `vuto_execute_code`, `vuto_decide`, and `vuto_people_search`.
+
+## License
+
+MIT

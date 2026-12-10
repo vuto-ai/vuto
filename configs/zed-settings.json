@@ -1,0 +1,12 @@
+{
+  "context_servers": {
+    "vuto": {
+      "command": {
+        "path": "vuto",
+        "args": [
+          "mcp"
+        ]
+      }
+    }
+  }
+}

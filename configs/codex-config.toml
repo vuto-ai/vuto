@@ -1,0 +1,10 @@
+# Vuto 2 provider configuration for Codex CLI (~/.codex/config.toml)
+# Docs: https://vuto.ai/developers
+model = "vuto-2"
+model_provider = "vuto"
+
+[model_providers.vuto]
+name = "Vuto"
+base_url = "https://vuto.ai/v2"
+env_key = "VUTO_API_KEY"
+wire_api = "responses"
