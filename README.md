@@ -67,6 +67,10 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 
 ## 4. MCP Tools (`https://vuto.ai/mcp`)
 
+[![Vuto MCP connector](https://glama.ai/mcp/connectors/ai.vuto/vuto/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vuto/vuto)
+
+Browse all 13 tools and test Vuto online in [Glama MCP Inspector](https://glama.ai/mcp/connectors/ai.vuto/vuto).
+
 Vuto exposes 13 tools over Streamable HTTP (`ai.vuto/vuto` in the Official MCP Registry):
 `vuto_chat`, `vuto_usage`, `vuto_find_code`, `vuto_docs_search`, `vuto_cloudflare_docs`, `vuto_site_search`, `vuto_generate_image`, `vuto_edit_image`, `vuto_discover_tools`, `vuto_run_tool`, `vuto_execute_code`, `vuto_decide`, and `vuto_people_search`.
 
