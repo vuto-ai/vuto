@@ -3,6 +3,7 @@
 Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 
 - Website: https://vuto.ai
+- API Keys Console: https://vuto.ai/console/keys
 - Developer docs: https://vuto.ai/developers
 - Pricing: https://vuto.ai/pricing
 - Machine-readable reference: https://vuto.ai/llms.txt
@@ -68,6 +69,8 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Continue | [`configs/continue-config.yaml`](configs/continue-config.yaml) | `https://vuto.ai/v2` |
 | Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
 | Promptfoo | [`configs/promptfooconfig.yaml`](configs/promptfooconfig.yaml) | `https://vuto.ai/v2` |
+| OpenHands | [`configs/openhands.env`](configs/openhands.env) | `https://vuto.ai/v2` |
+| goose | [`configs/goose.env`](configs/goose.env) | `https://vuto.ai/v2` |
 | x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
 ### Desktop & Self-Hosted AI Apps
