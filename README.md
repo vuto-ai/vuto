@@ -70,6 +70,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
 | CrewAI | [`configs/crewai.py`](configs/crewai.py) | `https://vuto.ai/v2` |
 | LlamaIndex | [`configs/llamaindex.py`](configs/llamaindex.py) | `https://vuto.ai/v2` |
+| LangChain | [`configs/langchain.py`](configs/langchain.py) | `https://vuto.ai/v2` |
 | Promptfoo | [`configs/promptfooconfig.yaml`](configs/promptfooconfig.yaml) | `https://vuto.ai/v2` |
 | OpenHands | [`configs/openhands.env`](configs/openhands.env) | `https://vuto.ai/v2` |
 | goose | [`configs/goose.env`](configs/goose.env) | `https://vuto.ai/v2` |
