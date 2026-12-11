@@ -58,7 +58,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Cline / Roo Code / Kilo Code | [`configs/cline-roo-kilo.json`](configs/cline-roo-kilo.json) | `https://vuto.ai/v2` |
 | Cursor (MCP) | [`configs/cursor-mcp.json`](configs/cursor-mcp.json) | Local `vuto mcp` |
 | VS Code (MCP) | [`configs/vscode-mcp.json`](configs/vscode-mcp.json) | Local `vuto mcp` |
-| Remote Streamable HTTP MCP | [`configs/mcp-remote.json`](configs/mcp-remote.json) | `https://vuto.ai/mcp` |
+| Remote Streamable HTTP MCP | [`configs/mcp-remote.json`](configs/mcp-remote.json) ([Guide](https://vuto.ai/guides/mcp)) | `https://vuto.ai/mcp` |
 | Zed | [`configs/zed-settings.json`](configs/zed-settings.json) | `https://vuto.ai/v2` |
 | Aider | [`configs/aider.env`](configs/aider.env) | `https://vuto.ai/v2` |
 | LiteLLM Proxy | [`configs/litellm-config.yaml`](configs/litellm-config.yaml) | `https://vuto.ai/v2` |
@@ -67,7 +67,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
 | Continue | [`configs/continue-config.yaml`](configs/continue-config.yaml) | `https://vuto.ai/v2` |
 | Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
-| x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) | `POST https://vuto.ai/v2/x402/key` |
+| x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
 ### Desktop & Self-Hosted AI Apps
 
