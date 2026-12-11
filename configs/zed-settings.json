@@ -8,5 +8,26 @@
         ]
       }
     }
+  },
+  "language_models": {
+    "openai_compatible": {
+      "vuto": {
+        "api_url": "https://vuto.ai/v2",
+        "available_models": [
+          {
+            "name": "vuto-2",
+            "display_name": "Vuto 2",
+            "max_tokens": 524288,
+            "max_output_tokens": 16384,
+            "capabilities": {
+              "tools": true,
+              "images": true,
+              "parallel_tool_calls": true,
+              "prompt_cache_key": true
+            }
+          }
+        ]
+      }
+    }
   }
 }
