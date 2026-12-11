@@ -1,0 +1,11 @@
+{
+  "provider": "Vuto",
+  "model": "vuto-2",
+  "name": "Vuto 2",
+  "baseUrl": "https://vuto.ai/v2",
+  "maxContext": 524288,
+  "maxResponse": 16384,
+  "vision": true,
+  "toolChoice": true,
+  "functionCall": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "vuto",
+  "name": "Vuto",
+  "baseURL": "https://vuto.ai/v2",
+  "apiKey": "${VUTO_API_KEY}",
+  "models": [
+    {
+      "id": "vuto-2",
+      "displayName": "Vuto 2",
+      "contextWindowTokens": 524288,
+      "maxOutput": 16384,
+      "vision": true,
+      "functionCall": true
+    }
+  ]
+}

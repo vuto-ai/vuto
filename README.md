@@ -152,3 +152,9 @@ View Vuto's verified listings on [Glama MCP Servers (`vuto-ai/vuto`)](https://gl
 
 - Browse all 13 MCP tools, schemas, and the live quality score.
 - Test the server directly in the browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+### Wave 6 Ecosystem Configs & Comparisons
+
+- Starter configs: [`configs/fastgpt.json`](configs/fastgpt.json), [`configs/lobehub.json`](configs/lobehub.json), [`configs/librechat.yaml`](configs/librechat.yaml), [`configs/khoj.env`](configs/khoj.env), [`configs/continue-config.yaml`](configs/continue-config.yaml), [`configs/roo-code.json`](configs/roo-code.json)
+- Setup guides: [FastGPT](https://vuto.ai/guides/fastgpt) · [LobeHub](https://vuto.ai/guides/lobehub) · [LibreChat](https://vuto.ai/guides/librechat) · [Khoj](https://vuto.ai/guides/khoj) · [Continue](https://vuto.ai/guides/continue) · [Roo Code & Kilo Code](https://vuto.ai/guides/roo-code)
+- Cost comparisons & interactive estimator: [Compare Hub](https://vuto.ai/compare) · [vs xAI Grok](https://vuto.ai/compare/xai) · [vs Mistral](https://vuto.ai/compare/mistral) · [vs Gemini](https://vuto.ai/compare/gemini) · [vs Perplexity](https://vuto.ai/compare/perplexity)
