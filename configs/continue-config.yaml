@@ -1,0 +1,19 @@
+# Vuto 2 provider configuration for Continue (~/.continue/config.yaml)
+# Docs: https://vuto.ai/developers
+name: Vuto 2
+version: 0.0.1
+schema: v1
+
+models:
+  - name: Vuto 2
+    provider: openai
+    model: vuto-2
+    apiBase: https://vuto.ai/v2
+    apiKey: ${{ secrets.VUTO_API_KEY }}
+    roles:
+      - chat
+      - edit
+      - apply
+    defaultCompletionOptions:
+      contextLength: 524288
+      maxTokens: 16384
