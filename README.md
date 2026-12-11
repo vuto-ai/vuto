@@ -122,7 +122,9 @@ npx -y github:vuto-ai/vuto
 
 ### Inspect on Glama before installing
 
-View Vuto's verified listing on [Glama MCP Directory](https://glama.ai/mcp/connectors/ai.vuto/vuto) to:
+[![vuto-ai/vuto MCP server](https://glama.ai/mcp/servers/vuto-ai/vuto/badges/score.svg)](https://glama.ai/mcp/servers/vuto-ai/vuto)
+
+View Vuto's verified listings on [Glama MCP Servers (`vuto-ai/vuto`)](https://glama.ai/mcp/servers/vuto-ai/vuto) and [Glama Remote Connectors (`ai.vuto/vuto`)](https://glama.ai/mcp/connectors/ai.vuto/vuto) to:
 
 - Browse all 13 MCP tools, schemas, and the live quality score.
 - Test the server directly in the browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector) before installing.
