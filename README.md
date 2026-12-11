@@ -82,13 +82,18 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 
 | App | Config / Setup | Base URL |
 | --- | --- | --- |
-| Open WebUI | [`configs/open-webui.env`](configs/open-webui.env) | `https://vuto.ai/v2` |
+| Open WebUI | [`configs/open-webui.env`](configs/open-webui.env) ([Guide](https://vuto.ai/guides/open-webui)) | `https://vuto.ai/v2` |
 | LobeHub / LobeChat | [`configs/lobehub.env`](configs/lobehub.env) | `https://vuto.ai/v2` |
-| LibreChat | [`configs/librechat.yaml`](configs/librechat.yaml) | `https://vuto.ai/v2` |
+| LibreChat | [`configs/librechat.yaml`](configs/librechat.yaml) ([Guide](https://vuto.ai/guides/open-webui)) | `https://vuto.ai/v2` |
 | AnythingLLM | [`configs/anythingllm.env`](configs/anythingllm.env) | `https://vuto.ai/v2` |
-| SillyTavern | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
-| Chatbox | [`configs/chatbox.json`](configs/chatbox.json) | `https://vuto.ai/v2` |
-| Cherry Studio / Jan | Add OpenAI-compatible provider `https://vuto.ai/v2`, model `vuto-2` | `https://vuto.ai/v2` |
+| SillyTavern | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) ([Guide](https://vuto.ai/guides/sillytavern)) | `https://vuto.ai/v2` |
+| Chatbox | [`configs/chatbox.json`](configs/chatbox.json) ([Guide](https://vuto.ai/guides/chatbox)) | `https://vuto.ai/v2` |
+| Cherry Studio | Add OpenAI-compatible provider `vuto-2` ([Guide](https://vuto.ai/guides/cherry-studio)) | `https://vuto.ai/v2` |
+| NextChat | [`configs/nextchat.env`](configs/nextchat.env) ([Guide](https://vuto.ai/guides/nextchat)) | `https://vuto.ai/v2` |
+| Dify | OpenAI-compatible provider `vuto-2` ([Guide](https://vuto.ai/guides/dify)) | `https://vuto.ai/v2` |
+| Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) ([Guide](https://vuto.ai/guides/bolt)) | `https://vuto.ai/v2` |
+| Fabric CLI | [`configs/fabric.env`](configs/fabric.env) ([Guide](https://vuto.ai/guides/fabric)) | `https://vuto.ai/v2` |
+| RAGFlow | Built-in OpenAI-compatible provider `vuto-2` | `https://vuto.ai/v2` |
 
 ## 3. SDK & Autonomous Agent Examples (`examples/`)
 
