@@ -74,6 +74,8 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Promptfoo | [`configs/promptfooconfig.yaml`](configs/promptfooconfig.yaml) | `https://vuto.ai/v2` |
 | OpenHands | [`configs/openhands.env`](configs/openhands.env) | `https://vuto.ai/v2` |
 | goose | [`configs/goose.env`](configs/goose.env) | `https://vuto.ai/v2` |
+| Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) | `https://vuto.ai/v2` |
+| avante.nvim (Neovim) | [`configs/avante.lua`](configs/avante.lua) | `https://vuto.ai/v2` |
 | x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
 ### Desktop & Self-Hosted AI Apps
@@ -85,6 +87,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | LibreChat | [`configs/librechat.yaml`](configs/librechat.yaml) | `https://vuto.ai/v2` |
 | AnythingLLM | [`configs/anythingllm.env`](configs/anythingllm.env) | `https://vuto.ai/v2` |
 | SillyTavern | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
+| Chatbox | [`configs/chatbox.json`](configs/chatbox.json) | `https://vuto.ai/v2` |
 | Cherry Studio / Jan | Add OpenAI-compatible provider `https://vuto.ai/v2`, model `vuto-2` | `https://vuto.ai/v2` |
 
 ## 3. SDK & Autonomous Agent Examples (`examples/`)

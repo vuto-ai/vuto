@@ -1,0 +1,16 @@
+{
+  "provider": "Vuto",
+  "apiType": "openai-compatible",
+  "apiHost": "https://vuto.ai/v2",
+  "apiPath": "/chat/completions",
+  "apiKey": "YOUR_VUTO_API_KEY",
+  "models": [
+    {
+      "modelId": "vuto-2",
+      "nickname": "Vuto 2",
+      "contextWindow": 524288,
+      "maxOutput": 16384,
+      "capabilities": ["reasoning", "tool_use", "vision"]
+    }
+  ]
+}
