@@ -6,6 +6,7 @@ Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 - API Keys Console: https://vuto.ai/console/keys
 - Developer docs: https://vuto.ai/developers
 - Pricing: https://vuto.ai/pricing
+- Comparisons: [Compare Hub](https://vuto.ai/compare) ([vs OpenAI](https://vuto.ai/compare/openai), [vs Claude](https://vuto.ai/compare/claude), [vs OpenRouter](https://vuto.ai/compare/openrouter), [vs Together AI](https://vuto.ai/compare/together), [vs Venice AI](https://vuto.ai/compare/venice))
 - Machine-readable reference: https://vuto.ai/llms.txt
 - OpenAPI 3.1.0 spec: https://vuto.ai/.well-known/openapi.json
 - Official MCP Registry: `ai.vuto/vuto` (`https://vuto.ai/mcp`)
@@ -68,13 +69,15 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
 | Continue | [`configs/continue-config.yaml`](configs/continue-config.yaml) | `https://vuto.ai/v2` |
 | Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
-| CrewAI | [`configs/crewai.py`](configs/crewai.py) | `https://vuto.ai/v2` |
-| LlamaIndex | [`configs/llamaindex.py`](configs/llamaindex.py) | `https://vuto.ai/v2` |
-| LangChain | [`configs/langchain.py`](configs/langchain.py) | `https://vuto.ai/v2` |
+| CrewAI | [`configs/crewai.py`](configs/crewai.py) ([Guide](https://vuto.ai/guides/crewai)) | `https://vuto.ai/v2` |
+| LlamaIndex | [`configs/llamaindex.py`](configs/llamaindex.py) ([Guide](https://vuto.ai/guides/llamaindex)) | `https://vuto.ai/v2` |
+| LangChain | [`configs/langchain.py`](configs/langchain.py) ([Guide](https://vuto.ai/guides/langchain)) | `https://vuto.ai/v2` |
 | Promptfoo | [`configs/promptfooconfig.yaml`](configs/promptfooconfig.yaml) | `https://vuto.ai/v2` |
-| OpenHands | [`configs/openhands.env`](configs/openhands.env) | `https://vuto.ai/v2` |
-| goose | [`configs/goose.env`](configs/goose.env) | `https://vuto.ai/v2` |
+| OpenHands | [`configs/openhands.env`](configs/openhands.env) ([Guide](https://vuto.ai/guides/openhands)) | `https://vuto.ai/v2` |
+| goose | [`configs/goose.env`](configs/goose.env) ([Guide](https://vuto.ai/guides/goose)) | `https://vuto.ai/v2` |
 | Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) | `https://vuto.ai/v2` |
+| Crush (Catwalk) | [`configs/crush-catwalk.json`](configs/crush-catwalk.json) | `https://vuto.ai/v2` |
+| AIChat CLI | [`configs/aichat.yaml`](configs/aichat.yaml) | `https://vuto.ai/v2` |
 | avante.nvim (Neovim) | [`configs/avante.lua`](configs/avante.lua) | `https://vuto.ai/v2` |
 | x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
@@ -93,7 +96,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Dify | OpenAI-compatible provider `vuto-2` ([Guide](https://vuto.ai/guides/dify)) | `https://vuto.ai/v2` |
 | Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) ([Guide](https://vuto.ai/guides/bolt)) | `https://vuto.ai/v2` |
 | Fabric CLI | [`configs/fabric.env`](configs/fabric.env) ([Guide](https://vuto.ai/guides/fabric)) | `https://vuto.ai/v2` |
-| RAGFlow | Built-in OpenAI-compatible provider `vuto-2` | `https://vuto.ai/v2` |
+| RAGFlow | [`configs/ragflow.json`](configs/ragflow.json) ([Guide](https://vuto.ai/guides/ragflow)) | `https://vuto.ai/v2` |
 
 ## 3. SDK & Autonomous Agent Examples (`examples/`)
 

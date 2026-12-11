@@ -1,0 +1,15 @@
+# ~/.config/aichat/config.yaml
+model: vuto:vuto-2
+clients:
+  - type: openai-compatible
+    name: vuto
+    api_base: https://vuto.ai/v2
+    api_key: $VUTO_API_KEY
+    models:
+      - name: vuto-2
+        max_input_tokens: 524288
+        max_output_tokens: 16384
+        input_price: 1
+        output_price: 4
+        supports_vision: true
+        supports_function_calling: true

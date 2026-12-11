@@ -1,0 +1,8 @@
+{
+  "factory": "Vuto",
+  "model_type": "chat",
+  "llm_name": "vuto-2",
+  "api_base": "https://vuto.ai/v2",
+  "api_key": "${VUTO_API_KEY}",
+  "max_tokens": 524288
+}
