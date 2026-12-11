@@ -20,8 +20,8 @@ Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 | Output pricing | `$4.00 / 1M` tokens |
 | Modalities | Text, images (`jpeg`, `png`, `gif`, `webp`), PDF & office documents |
 | Reasoning control | `reasoning_effort`: `none`, `low`, `medium`, `high`, `max` |
-| APIs | OpenAI Chat Completions (`/v2/chat/completions`), Anthropic Messages (`/v2/messages`, `/v1/messages`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
-| Billing | Prepaid credits & Pro/Max/Ultra plans via Card, USDC (`x402`, Base/Solana/Ethereum/Arbitrum), Monero (`XMR`), BTC, ETH, SOL. No 5-hour rate caps. |
+| APIs | OpenAI Chat Completions (`/v2/chat/completions`), OpenAI Responses (`/v2/responses`, `/v1/responses`), Anthropic Messages (`/v2/messages`, `/v1/messages`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
+| Billing | Prepaid credits & Pro/Max/Ultra plans via Apple Pay (1-tap $5 top-up at https://vuto.ai/pricing?buy=credits-5&pay=apple), Card, USDC (`x402`, Base/Solana/Ethereum/Arbitrum), Monero (`XMR`), BTC, ETH, SOL. No 5-hour rate caps. |
 
 ## 1. One-Command CLI Setup
 
@@ -67,6 +67,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
 | Continue | [`configs/continue-config.yaml`](configs/continue-config.yaml) | `https://vuto.ai/v2` |
 | Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
+| Promptfoo | [`configs/promptfooconfig.yaml`](configs/promptfooconfig.yaml) | `https://vuto.ai/v2` |
 | x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
 ### Desktop & Self-Hosted AI Apps
