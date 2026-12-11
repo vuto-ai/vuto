@@ -6,7 +6,7 @@ Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 - API Keys Console: https://vuto.ai/console/keys
 - Developer docs: https://vuto.ai/developers
 - Pricing: https://vuto.ai/pricing
-- Comparisons: [Compare Hub](https://vuto.ai/compare) ([vs OpenAI](https://vuto.ai/compare/openai), [vs Claude](https://vuto.ai/compare/claude), [vs OpenRouter](https://vuto.ai/compare/openrouter), [vs Together AI](https://vuto.ai/compare/together), [vs Venice AI](https://vuto.ai/compare/venice))
+- Comparisons: [Compare Hub](https://vuto.ai/compare) ([vs OpenAI](https://vuto.ai/compare/openai), [vs Claude](https://vuto.ai/compare/claude), [vs OpenRouter](https://vuto.ai/compare/openrouter), [vs Together AI](https://vuto.ai/compare/together), [vs Fireworks AI](https://vuto.ai/compare/fireworks), [vs Groq](https://vuto.ai/compare/groq), [vs Venice AI](https://vuto.ai/compare/venice))
 - Machine-readable reference: https://vuto.ai/llms.txt
 - OpenAPI 3.1.0 spec: https://vuto.ai/.well-known/openapi.json
 - Official MCP Registry: `ai.vuto/vuto` (`https://vuto.ai/mcp`)
@@ -23,7 +23,7 @@ Official starter repository for **Vuto 2** (`vuto-2`) by Vuto, Inc.
 | Modalities | Text, images (`jpeg`, `png`, `gif`, `webp`), PDF & office documents |
 | Reasoning control | `reasoning_effort`: `none`, `low`, `medium`, `high`, `max` |
 | APIs | OpenAI Chat Completions (`/v2/chat/completions`), OpenAI Responses (`/v2/responses`, `/v1/responses`), Anthropic Messages (`/v2/messages`, `/v1/messages`), Images (`/v2/images/generations`, `/v2/images/edits`), Web Search (`/v2/web/search`), MCP (`/mcp`) |
-| Billing | Prepaid credits & Pro/Max/Ultra plans via Apple Pay (1-tap $5 top-up at https://vuto.ai/pricing?buy=credits-5&pay=apple), Card, USDC (`x402`, Base/Solana/Ethereum/Arbitrum), Monero (`XMR`), BTC, ETH, SOL. No 5-hour rate caps. |
+| Billing | Prepaid credits & Pro/Max/Ultra plans via Apple Pay (1-tap $5 top-up at https://vuto.ai/console/billing?buy=credits-5&pay=apple), Card, Monero (`XMR`), USDC, BTC, ETH, SOL. No 5-hour rate caps. |
 
 ## 1. One-Command CLI Setup
 
@@ -76,8 +76,10 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | OpenHands | [`configs/openhands.env`](configs/openhands.env) ([Guide](https://vuto.ai/guides/openhands)) | `https://vuto.ai/v2` |
 | goose | [`configs/goose.env`](configs/goose.env) ([Guide](https://vuto.ai/guides/goose)) | `https://vuto.ai/v2` |
 | Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) | `https://vuto.ai/v2` |
-| Crush (Catwalk) | [`configs/crush-catwalk.json`](configs/crush-catwalk.json) | `https://vuto.ai/v2` |
-| AIChat CLI | [`configs/aichat.yaml`](configs/aichat.yaml) | `https://vuto.ai/v2` |
+| Crush (Catwalk) | [`configs/crush-catwalk.json`](configs/crush-catwalk.json) ([Guide](https://vuto.ai/guides/crush)) | `https://vuto.ai/v2` |
+| AIChat CLI | [`configs/aichat.yaml`](configs/aichat.yaml) ([Guide](https://vuto.ai/guides/aichat)) | `https://vuto.ai/v2` |
+| Simon Willison's `llm` CLI | [vuto-ai/llm-vuto](https://github.com/vuto-ai/llm-vuto) | `https://vuto.ai/v2` |
+| GPT Researcher | OpenAI-compatible `openai:vuto-2` ([Guide](https://vuto.ai/guides/gpt-researcher)) | `https://vuto.ai/v2` |
 | avante.nvim (Neovim) | [`configs/avante.lua`](configs/avante.lua) | `https://vuto.ai/v2` |
 | x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) ([Guide](https://vuto.ai/guides/x402)) | `POST https://vuto.ai/v2/x402/key` |
 
@@ -97,6 +99,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Bolt.diy | [`configs/bolt-diy.env`](configs/bolt-diy.env) ([Guide](https://vuto.ai/guides/bolt)) | `https://vuto.ai/v2` |
 | Fabric CLI | [`configs/fabric.env`](configs/fabric.env) ([Guide](https://vuto.ai/guides/fabric)) | `https://vuto.ai/v2` |
 | RAGFlow | [`configs/ragflow.json`](configs/ragflow.json) ([Guide](https://vuto.ai/guides/ragflow)) | `https://vuto.ai/v2` |
+| MaxKB | OpenAI-compatible provider `vuto-2` ([Guide](https://vuto.ai/guides/maxkb)) | `https://vuto.ai/v2` |
 
 ## 3. SDK & Autonomous Agent Examples (`examples/`)
 
