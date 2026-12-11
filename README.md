@@ -53,7 +53,7 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | Tool | Config File | Endpoint |
 | --- | --- | --- |
 | Claude Code | [`configs/claude-code.sh`](configs/claude-code.sh) | `ANTHROPIC_BASE_URL=https://vuto.ai` |
-| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`/v2/chat/completions`, stateless `/v2/responses`, `/v2/messages`) (`wire_api = chat`) |
+| Codex CLI | [`configs/codex-config.toml`](configs/codex-config.toml) | `https://vuto.ai/v2` (`wire_api = "responses"`) |
 | OpenCode | [`configs/opencode.json`](configs/opencode.json) | `https://vuto.ai/v2` + local MCP |
 | Cline / Roo Code / Kilo Code | [`configs/cline-roo-kilo.json`](configs/cline-roo-kilo.json) | `https://vuto.ai/v2` |
 | Cursor (MCP) | [`configs/cursor-mcp.json`](configs/cursor-mcp.json) | Local `vuto mcp` |
@@ -65,6 +65,9 @@ Supported `vuto connect` targets include Cursor, Windsurf, VS Code, Zed, Cline, 
 | OpenClaw | [`configs/openclaw.json`](configs/openclaw.json) | `https://vuto.ai/v2` |
 | Vercel AI SDK | [`configs/vercel-ai-sdk.ts`](configs/vercel-ai-sdk.ts) | `@ai-sdk/openai-compatible` |
 | SillyTavern (1-Click Extension) | [vuto-ai/vuto-sillytavern](https://github.com/vuto-ai/vuto-sillytavern) | `https://vuto.ai/v2` |
+| Continue | [`configs/continue-config.yaml`](configs/continue-config.yaml) | `https://vuto.ai/v2` |
+| Agno | [`configs/agno-example.py`](configs/agno-example.py) | `https://vuto.ai/v2` |
+| x402 Autonomous Agent (Base USDC) | [`configs/x402-quickstart.sh`](configs/x402-quickstart.sh) | `POST https://vuto.ai/v2/x402/key` |
 
 ### Desktop & Self-Hosted AI Apps
 
