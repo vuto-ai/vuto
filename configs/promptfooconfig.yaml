@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://promptfoo.dev/config-schema.json
+description: Evaluate Vuto 2 (524k context, OpenAI-compatible chat endpoint) with Promptfoo
+prompts:
+  - '{{question}}'
+
+providers:
+  - id: openai:chat:vuto-2
+    config:
+      apiBaseUrl: https://vuto.ai/v2
+      apiKeyEnvar: VUTO_API_KEY
+      reasoning_effort: low
+      temperature: 0.2
+      max_tokens: 4096
+
+tests:
+  - vars:
+      question: 'Summarize OWASP Top 10 injection mitigations in 3 concise bullet points.'
