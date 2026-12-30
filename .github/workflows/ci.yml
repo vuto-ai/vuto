@@ -27,18 +27,46 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Validate JS bridge, JSON configs, Python examples, and Homebrew formula syntax
+      - name: Validate JS bridge, configs, examples, Docker/Homebrew, and npm publish dry-run
         shell: bash
         run: |
           set -euo pipefail
           node --check bin/vuto-mcp.mjs
-          for f in package.json glama.json configs/*.json; do
+          pkg_ver="$(jq -r '.version' package.json)"
+          cli_ver="$(node bin/vuto-mcp.mjs --version)"
+          test "$cli_ver" = "$pkg_ver"
+          node bin/vuto-mcp.mjs --help >/dev/null
+
+          for f in package.json glama.json ./configs/*.json; do
             jq empty "$f"
           done
-          python3 -m py_compile configs/*.py
+          python3 -m py_compile ./configs/*.py ./examples/*.py
+          bash -n ./configs/*.sh ./examples/*.sh
+          python3 - <<'PY'
+          import pathlib, tomllib
+
+          for toml_file in sorted(pathlib.Path("configs").glob("*.toml")):
+              with open(toml_file, "rb") as fh:
+                  tomllib.load(fh)
+          dockerfile = pathlib.Path("Dockerfile").read_text(encoding="utf-8")
+          assert "FROM " in dockerfile and "bin/vuto-mcp.mjs" in dockerfile, "Invalid Dockerfile"
+          for line in dockerfile.splitlines():
+              parts = line.strip().split()
+              if len(parts) >= 3 and parts[0].upper() == "COPY":
+                  src = parts[1]
+                  assert pathlib.Path(src).exists(), f"Dockerfile COPY source missing: {src}"
+          print("OK: TOML configs and Dockerfile COPY sources verified.")
+          PY
+
           if [ -f Formula/vuto.rb ] && command -v ruby >/dev/null 2>&1; then
             ruby -c Formula/vuto.rb
           fi
+
+          # Simulate npm publish package tarball contents
+          pack_json="$(npm pack --dry-run --json)"
+          printf '%s' "$pack_json" | jq -e '.[0].files | map(.path) | index("bin/vuto-mcp.mjs") != null' >/dev/null
+          printf '%s' "$pack_json" | jq -e --arg v "$pkg_ver" '.[0].version == $v' >/dev/null
+          echo "OK: npm pack dry-run verified vuto-mcp@${pkg_ver}."
 
       - name: Public secret, path, IP, and editorial hygiene guard
         shell: bash
